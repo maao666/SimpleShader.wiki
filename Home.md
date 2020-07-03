@@ -1,28 +1,38 @@
 # Simple Shader
 
-## Sample Images
 
-`./shader -pl 1 2 2 1 1 1 -kd 0.5 0.5 0.5`
-1.png
+![7.png](https://github.com/maao666/SimpleShader/blob/master/Wiki/Images/7.png)
 
-`./shader -ks 0.8 0.8 0.8 -dl 1 1 1 1 1 1`
-2.png
-
-`./shader -ks 0.8 0.8 0.8 -kd 0.5 0.5 0.5 -dl 0 -1 -1 1 0.8 0.8`
-3.png
-
-`./shader -ks 0.5 0.5 0.5 -kd 0.5 0.5 0.5 -dl -1 1 -1 1 1 1 -pl 0 1 1 0.8 0.2 0.8 -sp 800`
-4.png
-
-`./shader -ks 0.5 0.5 0.5 -kd 0.5 0.5 0.5 -dl -1 1 -1 1 1 1 -pl 0 1 1 0.8 0.2 0.8 -sp 20 -spu 1 -spv 400`
-5.png
-
-`./shader -ks 0.5 0.5 0.5 -kd 0.5 0.5 0.5 -dl 1 1 1 1 1 1 -pl 0 1 1 0.8 0.2 0.8 -sp 2 -pl -1 -1 1 0.5 0.5 0.8`
-6.png
+Command line option to create:
 
 `./shader -ks 0.5 0.5 0.5 -kd 0.5 0.5 0.5 -dl 1 1 1 1 1 1 -pl 0 1 1 0.8 0.2 0.8 -sp 2 -pl -1 -1 1 0.5 0.5 0.8 -pl -0.5 1 1 0.8 0.3 0.2 -pl -1 1 1 0.1 0.8 0.2 -pl -1 -1 -1 0.1 0.1 0.5 -pl 1 1 1 0.1 0.1 0.2`
 
-7.png
+## Sample Images
+
+`./shader -pl 1 2 2 1 1 1 -kd 0.5 0.5 0.5`
+
+![1.png](https://github.com/maao666/SimpleShader/blob/master/Wiki/Images/1.png)
+
+`./shader -ks 0.8 0.8 0.8 -dl 1 1 1 1 1 1`
+
+![2.png](https://github.com/maao666/SimpleShader/blob/master/Wiki/Images/2.png)
+
+`./shader -ks 0.8 0.8 0.8 -kd 0.5 0.5 0.5 -dl 0 -1 -1 1 0.8 0.8`
+
+![3.png](https://github.com/maao666/SimpleShader/blob/master/Wiki/Images/3.png)
+
+`./shader -ks 0.5 0.5 0.5 -kd 0.5 0.5 0.5 -dl -1 1 -1 1 1 1 -pl 0 1 1 0.8 0.2 0.8 -sp 800`
+
+![4.png](https://github.com/maao666/SimpleShader/blob/master/Wiki/Images/4.png)
+
+`./shader -ks 0.5 0.5 0.5 -kd 0.5 0.5 0.5 -dl -1 1 -1 1 1 1 -pl 0 1 1 0.8 0.2 0.8 -sp 20 -spu 1 -spv 400`
+
+![5.png](https://github.com/maao666/SimpleShader/blob/master/Wiki/Images/5.png)
+
+`./shader -ks 0.5 0.5 0.5 -kd 0.5 0.5 0.5 -dl 1 1 1 1 1 1 -pl 0 1 1 0.8 0.2 0.8 -sp 2 -pl -1 -1 1 0.5 0.5 0.8`
+
+![6.png](https://github.com/maao666/SimpleShader/blob/master/Wiki/Images/6.png)
+
 
 ## Compiling
 
@@ -53,4 +63,3 @@ make
     * This adds a directional light to the scene. The x y z values are the direction that the light points in. The r g b values are it's color.
 * -asm
     * Ashikhmin-Shirley materials
-
